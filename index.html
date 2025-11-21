@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>ídolos do Furacão</title>
+</head>
+<body>
+    <header>
+        <h1>Galeria dos ídolos do Furacão</h1>
+        <div>
+            <input type="text" placeholder="Digite o nome da lenda">
+            <button id="botao-busca" onclick="iniciarBusca()">Buscar</button>
+        </div>
+    </header>
+
+    <main>
+        <section class="card-container">
+            <p id="loading-message">Carregando...</p>
+            <p id="error-message" style="display: none;">Ocorreu um erro ao carregar os dados.</p>
+            <!-- <article class="card">
+                <h2>JavaScript</h2>
+                <p>1995</p>
+                <p>JavaScript é uma linguagem de programação</p>
+                <a href="https://developer.mozilla.org/pt-BR/docs/Web/JavaScript" target="_blank">Saiba mais</a>
+            </article> -->
+
+        </section>
+    </main>
+
+    <footer>
+        <ul class="footer-links">
+            <li>
+                <a href="https://github.com/Gui179" target="_blank">Github</a>
+            </li>
+            <li>
+                <a href="https://www.athletico.com.br" target="_blank">Athletico Paranaense</a>
+            </li>
+        </ul>
+    </footer>
+    <script src="script.js"></script>
+    <button onclick="topFunction()" id="back-to-top" title="Go to top">Voltar ao topo</button>
+</body>
+</html>

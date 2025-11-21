@@ -1,0 +1,368 @@
+[
+  {
+    "nome": "Barcímio Sicupira Júnior",
+    "descricao": "Barcímio Sicupira Junior conhecido como Sicupira foi um futebolista e comentarista esportivo brasileiro, é o maior ídolo do Athletico Paranaense.",
+    "ano": 1944,
+    "link": "https://www.athletico.com.br/noticia/sicupira-recebeu-titulo-de-cidadao-honorario-do-parana"
+  },
+  {
+    "nome": "Paulo Baier",
+    "descricao": "Paulo César Baier é um treinador e ex-futebolista brasileiro que atuava como meio-campista. Um exímio cobrador de faltas.",
+    "ano": 1974,
+    "link": "https://www.transfermarkt.com.br/paulo-baier/leistungsdatendetails/spieler/53743"
+  },
+  {
+    "nome": "Alex Mineiro",
+    "descricao": "Grande nome do título brasileiro de 2001, considerado o melhor atacante daquele Brasileirão.",
+    "ano": 1975,
+    "link": "https://pt.wikipedia.org/wiki/Alex_Mineiro"
+  },
+  {
+    "nome": "Kléberson",
+    "descricao": "Campeão mundial com a Seleção Brasileira em 2002, foi um dos principais jogadores do Athletico no início dos anos 2000.",
+    "ano": 1979,
+    "link": "https://pt.wikipedia.org/wiki/Jos%C3%A9_Kl%C3%A9berson_Pereira"
+  },
+  {
+    "nome": "Washington",
+    "descricao": "Atacante que formou uma dupla de sucesso com Assis, liderando o time no bicampeonato estadual de 1982 e 1983.",
+    "ano": 1960,
+    "link": "https://pt.wikipedia.org/wiki/Washington_C%C3%A9sar_Santos"
+  },
+  {
+    "nome": "Dagoberto",
+    "descricao": "Atacante habilidoso e veloz, foi peça importante no time do Athletico em meados dos anos 2000.",
+    "ano": 1983,
+    "link": "https://pt.wikipedia.org/wiki/Dagoberto_Pelentier"
+  },
+  {
+    "nome": "Fernandinho",
+    "descricao": "Volante de classe mundial, revelado pelo Athletico, com longa e vitoriosa carreira na Europa.",
+    "ano": 1985,
+    "link": "https://pt.wikipedia.org/wiki/Fernando_Luiz_Roza"
+  },
+  {
+    "nome": "Weverton",
+    "descricao": "Goleiro campeão olímpico com a Seleção Brasileira em 2016, teve passagem marcante pelo Athletico.",
+    "ano": 1987,
+    "link": "https://pt.wikipedia.org/wiki/Weverton_Pereira_da_Silva"
+  },
+  {
+    "nome": "Lucho González",
+    "descricao": "Meio-campista argentino com vitoriosa carreira na Europa, encerrou sua carreira no Athletico, conquistando a Copa Sul-Americana.",
+    "ano": 1981,
+    "link": "https://pt.wikipedia.org/wiki/Lucho_Gonz%C3%A1lez"
+  },
+  {
+    "nome": "Nikão",
+    "descricao": "Herói do título da Copa Sul-Americana de 2021, foi um dos jogadores mais importantes do clube na última década.",
+    "ano": 1992,
+    "link": "https://pt.wikipedia.org/wiki/Maycon_Vinicius_Ferreira_da_Cruz"
+  },
+  {
+    "nome": "Bruno Guimarães",
+    "descricao": "Meio-campista moderno, revelado pelo Athletico, que rapidamente se destacou e foi para o futebol europeu.",
+    "ano": 1997,
+    "link": "https://pt.wikipedia.org/wiki/Bruno_Guimar%C3%A3es"
+  },
+  {
+    "nome": "Caju",
+    "descricao": "Atacante lendário, o primeiro 'General'. Um pilar da arquitetura histórica do clube, representando o 'legacy code' que precisa ser honrado.",
+    "data_nascimento": "1948",
+    "link": "https://www.athletico.com.br/historia/",
+    "tags": [
+      "legacy code",
+      "mainframe",
+      "refatoração",
+      "idolos do athletico paranaense"
+    ]
+  },
+  {
+    "nome": "Assis",
+    "descricao": "Meio-campista clássico e elegante, notável por sua precisão na entrega do produto final. Essencial na 'architecture design' do time.",
+    "data_nascimento": "1954",
+    "link": "https://www.athletico.com.br/",
+    "tags": [
+      "architecture design",
+      "clean code",
+      "product delivery",
+      "meio-campo"
+    ]
+  },
+  {
+    "nome": "Oséas",
+    "descricao": "Peça chave no título de 2001, executando o 'deployment' ofensivo com sucesso. Um especialista em 'backend' com finalização de 'full stack'.",
+    "data_nascimento": "1971",
+    "link": "https://www.athletico.com.br/campeoes/",
+    "tags": [
+      "deployment strategy",
+      "backend",
+      "full stack",
+      "campeão brasileiro"
+    ]
+  },
+  {
+    "nome": "Renaldo",
+    "descricao": "Atacante que representava a 'performance' e a alta taxa de conversão de gols. Um especialista em 'data science' ofensiva.",
+    "data_nascimento": "1970",
+    "link": "https://www.athletico.com.br/",
+    "tags": [
+      "performance metrics",
+      "data science",
+      "high availability",
+      "atacante"
+    ]
+  },
+  {
+    "nome": "Flávio",
+    "descricao": "Zagueiro essencial dos anos 90. Sua solidez era o 'protocolo de segurança' defensivo, atuando como um 'firewall' humano.",
+    "data_nascimento": "1972",
+    "link": "https://www.athletico.com.br/",
+    "tags": [
+      "security protocol",
+      "firewall",
+      "defesa",
+      "zagueiro"
+    ]
+  },
+  {
+    "nome": "Jadson",
+    "descricao": "Goleiro ídolo, conhecido por suas defesas que eram verdadeiros 'rollback' de ataques adversários. Mestre em 'disaster recovery'.",
+    "data_nascimento": "1973",
+    "link": "https://www.athletico.com.br/",
+    "tags": [
+      "rollback mechanism",
+      "disaster recovery",
+      "goleiro",
+      "campeão brasileiro"
+    ]
+  },
+  {
+    "nome": "Pinga",
+    "descricao": "Meio-campista habilidoso dos anos 2000, responsável pela 'conexão' e 'integração contínua' entre defesa e ataque, como um 'API gateway'.",
+    "data_nascimento": "1980",
+    "link": "https://www.athletico.com.br/",
+    "tags": [
+      "api gateway",
+      "microservices",
+      "integração contínua",
+      "meio-campo"
+    ]
+  },
+  {
+    "nome": "Adriano Imperador",
+    "descricao": "Atacante de altíssimo 'poder computacional' quando engajado. Um projeto de 'machine learning' com picos de performance extraordinários.",
+    "data_nascimento": "1982",
+    "link": "https://www.athletico.com.br/",
+    "tags": [
+      "machine learning",
+      "mvp",
+      "escalabilidade horizontal",
+      "atacante"
+    ]
+  },
+  {
+    "nome": "Guilherme",
+    "descricao": "Meia criativo, atuando como o 'framework' que dava estrutura e método (TDD) ao time, essencial na 'agile methodology' rubro-negra.",
+    "data_nascimento": "1988",
+    "link": "https://www.athletico.com.br/",
+    "tags": [
+      "framework core",
+      "agile methodology",
+      "tdd",
+      "meia armador"
+    ]
+  },
+  {
+    "nome": "Elias",
+    "descricao": "Lateral direito com grande capacidade de 'throughput' no apoio ofensivo. Velocidade na 'streaming data' do lado do campo.",
+    "data_nascimento": "1975",
+    "link": "https://www.athletico.com.br/",
+    "tags": [
+      "throughput optimization",
+      "latency",
+      "streaming data",
+      "lateral direito"
+    ]
+  },
+  {
+    "nome": "Netinho",
+    "descricao": "Volante essencial no título de 2001, provendo a 'base de dados' e a recuperação de informações cruciais para o sistema.",
+    "data_nascimento": "1977",
+    "link": "https://www.athletico.com.br/campeoes/",
+    "tags": [
+      "database reliability",
+      "data integrity",
+      "sql",
+      "volante"
+    ]
+  },
+  {
+    "nome": "Dênis Marques",
+    "descricao": "Atacante decisivo, com grande taxa de 'conversão' de chances em gols. Foco total na 'user experience' do torcedor.",
+    "data_nascimento": "1981",
+    "link": "https://www.athletico.com.br/",
+    "tags": [
+      "conversion rate",
+      "user experience",
+      "frontend development",
+      "atacante"
+    ]
+  },
+  {
+    "nome": "Deivid",
+    "descricao": "Centroavante poderoso. Um 'load balancer' para a pressão defensiva adversária, distribuindo o peso do ataque.",
+    "data_nascimento": "1979",
+    "link": "https://www.athletico.com.br/",
+    "tags": [
+      "load balancing",
+      "server side",
+      "high throughput",
+      "centroavante"
+    ]
+  },
+  {
+    "nome": "Vitor Roque",
+    "descricao": "Jovem talento de rápida 'escalabilidade' e alto valor de mercado. Um projeto 'next-gen' de exportação de dados.",
+    "data_nascimento": "2005",
+    "link": "https://www.athletico.com.br/",
+    "tags": [
+      "scalability",
+      "next gen",
+      "machine learning model",
+      "transferências"
+    ]
+  },
+  {
+    "nome": "Khellven",
+    "descricao": "Lateral moderno. Sua velocidade e cruzamentos são um exemplo de 'otimização de rota' e 'delivery pipeline' de assistências.",
+    "data_nascimento": "2001",
+    "link": "https://www.athletico.com.br/",
+    "tags": [
+      "route optimization",
+      "delivery pipeline",
+      "ci/cd",
+      "lateral"
+    ]
+  },
+  {
+    "nome": "Thiago Heleno",
+    "descricao": "O General. Zagueiro central, fundamental na 'governança' defensiva e na manutenção da 'system stability' do time.",
+    "data_nascimento": "1988",
+    "link": "https://www.athletico.com.br/",
+    "tags": [
+      "system stability",
+      "governance",
+      "security patch",
+      "capitão"
+    ]
+  },
+  {
+    "nome": "Zé Ivaldo",
+    "descricao": "Zagueiro polivalente. Um 'container' defensivo que se adapta a várias posições táticas, facilitando a implantação via 'DevOps'.",
+    "data_nascimento": "1997",
+    "link": "https://www.athletico.com.br/",
+    "tags": [
+      "docker container",
+      "virtualization",
+      "devops",
+      "zagueiro"
+    ]
+  },
+  {
+    "nome": "Márcio Azevedo",
+    "descricao": "Lateral esquerdo com grande volume de jogo, garantindo a 'redundância' na criação de jogadas pela esquerda, evitando falhas no 'cluster'.",
+    "data_nascimento": "1986",
+    "link": "https://www.athletico.com.br/",
+    "tags": [
+      "data redundancy",
+      "high availability",
+      "cluster",
+      "lateral esquerdo"
+    ]
+  },
+  {
+    "nome": "Alberto",
+    "descricao": "Goleador do final dos anos 90, especialista em 'execução' de jogadas e finalização de 'testes' no ambiente adversário.",
+    "data_nascimento": "1974",
+    "link": "https://www.athletico.com.br/",
+    "tags": [
+      "execution plan",
+      "final user",
+      "testing environment",
+      "atacante"
+    ]
+  },
+  {
+    "nome": "Cocito",
+    "descricao": "Volante guerreiro do 2001. Seu estilo era o puro 'hardcoding' da marcação, sem desvios táticos e com foco no 'hardware optimization'.",
+    "data_nascimento": "1974",
+    "link": "https://www.athletico.com.br/campeoes/",
+    "tags": [
+      "hardcoding",
+      "raw processing",
+      "hardware optimization",
+      "volante"
+    ]
+  },
+  {
+    "nome": "Ferreira",
+    "descricao": "Lateral/Volante do 2001, conhecido por sua 'resiliência' e capacidade de recuperação de bola, atuando como um 'bug fixing' constante.",
+    "data_nascimento": "1973",
+    "link": "https://www.athletico.com.br/campeoes/",
+    "tags": [
+      "system resilience",
+      "bug fixing",
+      "error handling",
+      "campeão brasileiro"
+    ]
+  },
+  {
+    "nome": "Lima",
+    "descricao": "Meia que distribuía o jogo com maestria, o verdadeiro 'controlador de tráfego' no meio-campo, especialista em 'network architecture'.",
+    "data_nascimento": "1973",
+    "link": "https://www.athletico.com.br/campeoes/",
+    "tags": [
+      "traffic controller",
+      "network architecture",
+      "routing",
+      "meia"
+    ]
+  },
+  {
+    "nome": "Sidiclei",
+    "descricao": "Zagueiro dos anos 90/2000. Sua consistência era o 'log' ininterrupto da defesa, permitindo fácil 'monitoring system' da zaga.",
+    "data_nascimento": "1972",
+    "link": "https://www.athletico.com.br/",
+    "tags": [
+      "logging",
+      "monitoring system",
+      "debugging",
+      "zagueiro"
+    ]
+  },
+  {
+    "nome": "Petkovic",
+    "descricao": "Mestre das bolas paradas. Sua inteligência e previsibilidade em campo eram a 'inteligência artificial' do ataque, com 'predictive model' impecável.",
+    "data_nascimento": "1972",
+    "link": "https://www.athletico.com.br/",
+    "tags": [
+      "artificial intelligence",
+      "data mining",
+      "predictive model",
+      "free kicks"
+    ]
+  },
+  {
+    "nome": "André Lima",
+    "descricao": "Centroavante que garantia a 'persistency' dos gols em momentos cruciais. Um verdadeiro 'storage solution' para bolas na rede.",
+    "data_nascimento": "1985",
+    "link": "https://www.athletico.com.br/",
+    "tags": [
+      "data persistence",
+      "storage solutions",
+      "cloud computing",
+      "centroavante"
+    ]
+  }
+]
